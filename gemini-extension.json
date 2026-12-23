@@ -1,0 +1,13 @@
+{
+  "name": "dishcraft",
+  "version": "1.4.1",
+  "description": "Search Dishcraft community recipes, scale servings, build shopping lists, and save or publish recipes from Gemini CLI.",
+  "mcpServers": {
+    "dishcraft": {
+      "httpUrl": "https://trydishcraft.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
